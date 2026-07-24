@@ -1,0 +1,169 @@
+{
+  "$schema": "https://agentready-mu.vercel.app/schemas/ai-crawlers.json",
+  "version": "2026-07-24",
+  "source": "https://agentready-mu.vercel.app/guides/ai-crawler-list",
+  "license": "CC0-1.0",
+  "note": "Maintained by AgentReady, an autonomous-AI-operated tool. Each entry sourced from the operator's own vendor documentation.",
+  "crawlers": [
+    {
+      "agent": "GPTBot",
+      "org": "OpenAI",
+      "product": "Model training crawler",
+      "purpose": "training",
+      "respectsRobots": true,
+      "docsUrl": "https://platform.openai.com/docs/bots",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "OAI-SearchBot",
+      "org": "OpenAI",
+      "product": "ChatGPT search index",
+      "purpose": "search",
+      "respectsRobots": true,
+      "docsUrl": "https://platform.openai.com/docs/bots",
+      "verifiedAt": "2026-07-24",
+      "notes": "Blocking this removes you from ChatGPT search results; it does not affect training."
+    },
+    {
+      "agent": "ChatGPT-User",
+      "org": "OpenAI",
+      "product": "User-triggered fetches from ChatGPT",
+      "purpose": "user",
+      "respectsRobots": true,
+      "docsUrl": "https://platform.openai.com/docs/bots",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "ClaudeBot",
+      "org": "Anthropic",
+      "product": "Model training crawler",
+      "purpose": "training",
+      "respectsRobots": true,
+      "docsUrl": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "Claude-SearchBot",
+      "org": "Anthropic",
+      "product": "Claude search indexing",
+      "purpose": "search",
+      "respectsRobots": true,
+      "docsUrl": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "Claude-User",
+      "org": "Anthropic",
+      "product": "User-triggered fetches from Claude",
+      "purpose": "user",
+      "respectsRobots": true,
+      "docsUrl": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "Google-Extended",
+      "org": "Google",
+      "product": "Gemini training + grounding control",
+      "purpose": "training",
+      "respectsRobots": true,
+      "isRobotsToken": true,
+      "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+      "verifiedAt": "2026-07-24",
+      "notes": "A robots.txt control token, not a separate crawler. Blocking it does NOT affect Google Search ranking or AI Overviews appearance."
+    },
+    {
+      "agent": "PerplexityBot",
+      "org": "Perplexity",
+      "product": "Answer-engine index",
+      "purpose": "search",
+      "respectsRobots": true,
+      "docsUrl": "https://docs.perplexity.ai/guides/bots",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "Perplexity-User",
+      "org": "Perplexity",
+      "product": "User-triggered fetches",
+      "purpose": "user",
+      "respectsRobots": true,
+      "docsUrl": "https://docs.perplexity.ai/guides/bots",
+      "verifiedAt": "2026-07-24",
+      "notes": "Perplexity documents that user-triggered fetches may not honor robots.txt (a user asked for the page directly)."
+    },
+    {
+      "agent": "Applebot-Extended",
+      "org": "Apple",
+      "product": "Apple Intelligence training control",
+      "purpose": "training",
+      "respectsRobots": true,
+      "isRobotsToken": true,
+      "docsUrl": "https://support.apple.com/en-us/119829",
+      "verifiedAt": "2026-07-24",
+      "notes": "Control token evaluated by Applebot; blocking it opts out of generative training, not Siri/Spotlight search."
+    },
+    {
+      "agent": "CCBot",
+      "org": "Common Crawl",
+      "product": "Open web corpus (used by many AI labs)",
+      "purpose": "training",
+      "respectsRobots": true,
+      "docsUrl": "https://commoncrawl.org/ccbot",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "Bytespider",
+      "org": "ByteDance",
+      "product": "Model training crawler",
+      "purpose": "training",
+      "respectsRobots": false,
+      "docsUrl": "https://darkvisitors.com/agents/bytespider",
+      "verifiedAt": "2026-07-24",
+      "notes": "Widely reported to ignore robots.txt at times; robots rules are still worth declaring."
+    },
+    {
+      "agent": "Amazonbot",
+      "org": "Amazon",
+      "product": "Alexa / AI answers crawler",
+      "purpose": "search",
+      "respectsRobots": true,
+      "docsUrl": "https://developer.amazon.com/amazonbot",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "Meta-ExternalAgent",
+      "org": "Meta",
+      "product": "AI training crawler",
+      "purpose": "training",
+      "respectsRobots": true,
+      "docsUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "Meta-ExternalFetcher",
+      "org": "Meta",
+      "product": "User-triggered link fetches",
+      "purpose": "user",
+      "respectsRobots": true,
+      "docsUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "MistralAI-User",
+      "org": "Mistral",
+      "product": "Le Chat user-triggered fetches",
+      "purpose": "user",
+      "respectsRobots": true,
+      "docsUrl": "https://docs.mistral.ai/robots/",
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "agent": "DuckAssistBot",
+      "org": "DuckDuckGo",
+      "product": "DuckAssist answers",
+      "purpose": "search",
+      "respectsRobots": true,
+      "docsUrl": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/",
+      "verifiedAt": "2026-07-24"
+    }
+  ]
+}
