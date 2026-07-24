@@ -33,7 +33,7 @@ A machine-readable, source-cited list of the AI crawlers and user agents that fe
 ## Usage
 
 ```bash
-curl -s https://raw.githubusercontent.com/OWNER/ai-crawlers-registry/main/ai-crawlers.json
+curl -s https://raw.githubusercontent.com/aviharrison957-dev/ai-crawlers-registry/main/ai-crawlers.json
 ```
 
 Use it to generate robots.txt policies, build crawler-detection rules, or explain to a team what blocking a given bot actually does. Public domain (CC0) — no attribution required, though a link back is appreciated.
